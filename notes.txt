@@ -1,0 +1,5 @@
+Phishing Analysis Notes
+
+I would report emails such as phish-kestrel-suspended.eml, phish-parcel-fee.eml, and other emails classified as High or Very High risk. These emails contain suspicious sender domains, misleading links, urgent messages, requests for sensitive information, and email authentication failures. These characteristics indicate possible phishing attempts.
+
+One limitation of Mail Check is that it may not identify every new or cleverly designed phishing email. It may also flag some legitimate emails because of suspicious-looking links or wording. Therefore, the results should be reviewed manually before taking action.
